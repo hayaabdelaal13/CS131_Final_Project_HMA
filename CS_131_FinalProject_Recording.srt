@@ -1,0 +1,698 @@
+1
+00:00:08,140 --> 00:00:11,220
+For my final project,
+I decided to make a
+
+2
+00:00:11,220 --> 00:00:17,340
+program of a coffee
+shop ordering system.
+
+3
+00:00:24,390 --> 00:00:25,790
+First of all, I'm
+going to run my
+
+4
+00:00:25,790 --> 00:00:27,890
+program, show you how it works.
+
+5
+00:00:36,830 --> 00:00:39,030
+It tells you welcome
+to the coffee
+
+6
+00:00:39,030 --> 00:00:40,830
+shop and then it
+asks for a name.
+
+7
+00:00:41,290 --> 00:00:44,010
+So I'm going to put
+in my name and enter.
+
+8
+00:00:44,300 --> 00:00:46,490
+Then it's going to ask
+me if I'm a member.
+
+9
+00:00:46,910 --> 00:00:49,720
+I'm going to assume that
+I am, so I'm going to say
+
+10
+00:00:49,720 --> 00:00:53,550
+yes. gonna say Y because it
+asks you to put in Y or N
+
+11
+00:00:57,880 --> 00:01:01,630
+so it says choose an option
+so let's see how it let's
+
+12
+00:01:01,630 --> 00:01:03,790
+say I want to I want to
+view my menu so I'm gonna
+
+13
+00:01:03,790 --> 00:01:07,970
+save one you're just going
+to print out the menu for
+
+14
+00:01:07,970 --> 00:01:10,470
+me and then it's going to
+ask me again what I want to
+
+15
+00:01:10,470 --> 00:01:18,570
+do this time I'll say I
+want to add an item so it's
+
+16
+00:01:19,470 --> 00:01:22,310
+It gives me the menu
+again and then asks me
+
+17
+00:01:22,310 --> 00:01:25,570
+to enter the item number
+to add to my order.
+
+18
+00:01:26,430 --> 00:01:30,430
+So let's say I want a
+latte so I'll just save
+
+19
+00:01:30,430 --> 00:01:35,590
+one and then it asks me
+what I want to do again.
+
+20
+00:01:36,620 --> 00:01:38,910
+Let's say I want to
+add another item so
+
+21
+00:01:38,910 --> 00:01:42,310
+I'll say two again and
+I'm going to put in
+
+22
+00:01:42,310 --> 00:01:45,930
+a blueberry muffin
+which is number eight.
+
+23
+00:01:47,330 --> 00:01:49,370
+But now I changed my
+mind and I don't want
+
+24
+00:01:49,370 --> 00:01:50,770
+the muffin anymore,
+so I'm going to go
+
+25
+00:01:50,770 --> 00:01:55,350
+back and remove it, and
+it asks me which item
+
+26
+00:01:55,350 --> 00:01:57,330
+I want to remove from
+my order already,
+
+27
+00:01:58,050 --> 00:01:59,030
+let's say 2.
+
+28
+00:02:00,030 --> 00:02:03,150
+Now let's say I'm
+good with what I have
+
+29
+00:02:03,150 --> 00:02:05,340
+and I want to check
+out, so I'll say 4,
+
+30
+00:02:06,030 --> 00:02:09,890
+it'll print out the receipt
+for me right here, and
+
+31
+00:02:09,890 --> 00:02:13,870
+as you can see it calculates
+the discount and removes
+
+32
+00:02:13,870 --> 00:02:18,760
+it since I've since I'm
+a member customer this
+
+33
+00:02:19,430 --> 00:02:23,030
+is hollow this is how my
+program works basically so
+
+34
+00:02:29,420 --> 00:02:31,180
+here it is explaining in more
+
+35
+00:02:31,180 --> 00:02:33,540
+more detail how
+exactly it works
+
+36
+00:02:34,280 --> 00:02:38,020
+like checking in asking me
+to enter my name and saying
+
+37
+00:02:38,020 --> 00:02:42,040
+if I'm a member and then you
+can view menu and all that
+
+38
+00:02:42,040 --> 00:02:46,220
+stuff and add or remove
+items and then you get a
+
+39
+00:02:46,220 --> 00:02:50,820
+receipt with subtotal discounts
+tax total I made my taxes
+
+40
+00:02:50,820 --> 00:02:54,380
+at six percent and members
+get a ten percent discount
+
+41
+00:02:55,200 --> 00:02:58,720
+also a wrong number
+or typo does show an
+
+42
+00:02:58,720 --> 00:03:01,570
+error and asks me to
+put in a correct correct
+
+43
+00:03:06,120 --> 00:03:09,040
+also a wrong number
+or a typo shows an
+
+44
+00:03:09,040 --> 00:03:11,000
+error and then asked
+me to put it in again
+
+45
+00:03:14,600 --> 00:03:20,140
+here's a here's my example
+of inheritance I made
+
+46
+00:03:20,140 --> 00:03:24,680
+menu item as my parent as
+my main parent class and
+
+47
+00:03:24,680 --> 00:03:27,980
+I have two subclasses
+coming out from extending
+
+48
+00:03:27,980 --> 00:03:31,840
+from menu item I have
+drink and pastries and then
+
+49
+00:03:31,870 --> 00:03:35,900
+drink is drink also has its
+own subclasses hard drink
+
+50
+00:03:35,900 --> 00:03:38,860
+and then ice drink and
+so on for hot drink and
+
+51
+00:03:38,860 --> 00:03:41,540
+ice drink. From hot drink
+we have latte, espresso,
+
+52
+00:03:41,540 --> 00:03:44,180
+and from ice drink we
+have cold brew and frappe.
+
+53
+00:03:45,600 --> 00:03:49,500
+I made menu item drink,
+hot drink, ice drink as
+
+54
+00:03:49,500 --> 00:03:55,060
+abstract classes so I can
+insinuate a class, I mean
+
+55
+00:03:55,060 --> 00:03:59,070
+an object, out of them
+since they're not the final.
+
+56
+00:03:59,420 --> 00:04:04,380
+And then I made these other
+classes with each of them
+
+57
+00:04:04,380 --> 00:04:07,480
+having their own purpose
+or job so I don't have to
+
+58
+00:04:07,480 --> 00:04:10,300
+have everything in just one
+class to make it more easier
+
+59
+00:04:10,300 --> 00:04:14,780
+to understand so basically
+I have menu which is
+
+60
+00:04:14,780 --> 00:04:17,580
+like basically stores of
+like all my items that I've
+
+61
+00:04:17,580 --> 00:04:21,380
+like all the items that we
+sell the shop sells sorry
+
+62
+00:04:21,490 --> 00:04:25,620
+and it has them like print
+out like what like their
+
+63
+00:04:25,620 --> 00:04:28,420
+prices their sizes and all
+their information about them
+
+64
+00:04:28,420 --> 00:04:33,380
+and then I have the my
+shop class which basically
+
+65
+00:04:33,380 --> 00:04:36,220
+connects everything together
+and holds the order that
+
+66
+00:04:36,340 --> 00:04:39,580
+and holds the user's order
+and does all the math and
+
+67
+00:04:39,580 --> 00:04:42,500
+everything then the receipt
+basically just formats and
+
+68
+00:04:42,500 --> 00:04:44,960
+prints the final receipt
+which is like the final
+
+69
+00:04:44,960 --> 00:04:49,280
+output and then I have the
+customers class which stores
+
+70
+00:04:49,280 --> 00:04:52,740
+the name of the customer
+and whether or not they're a
+
+71
+00:04:52,740 --> 00:04:57,840
+member so and the percentage
+of the discount rate as
+
+72
+00:04:57,840 --> 00:05:02,600
+well then there's item list
+which is a generic list
+
+73
+00:05:02,700 --> 00:05:06,420
+which is used for
+storing the menu or the
+
+74
+00:05:06,420 --> 00:05:09,300
+order depending on how
+we use it is basically
+
+75
+00:05:09,300 --> 00:05:14,080
+an array list holding all
+different all different
+
+76
+00:05:14,080 --> 00:05:18,900
+types of menu items
+since there's they're
+
+77
+00:05:18,900 --> 00:05:21,660
+all different typed
+up different objects.
+
+78
+00:05:23,900 --> 00:05:26,240
+Lastly I have my
+application class
+
+79
+00:05:26,240 --> 00:05:28,180
+which basically runs everything
+
+80
+00:05:28,660 --> 00:05:33,060
+and passes all the
+choices and the user
+
+81
+00:05:33,060 --> 00:05:37,100
+picks and makes
+everything work basically.
+
+82
+00:05:40,350 --> 00:05:43,200
+Here is my example of
+polymorphism that I've
+
+83
+00:05:43,200 --> 00:05:46,680
+used in my code. As
+I've said before my menu
+
+84
+00:05:46,680 --> 00:05:49,500
+item drink, iString
+and Harddrink are all
+
+85
+00:05:49,500 --> 00:05:54,400
+abstract classes to
+prevent the user from being
+
+86
+00:05:54,400 --> 00:05:58,640
+able to insinuate an
+object of that type.
+
+87
+00:06:00,300 --> 00:06:07,720
+And I also override my toString
+
+88
+00:06:07,720 --> 00:06:10,520
+method in each subclass,
+
+89
+00:06:11,580 --> 00:06:15,940
+um because they all kind
+of have the same formatting
+
+90
+00:06:15,940 --> 00:06:19,740
+in the start but like for
+example I started off with
+
+91
+00:06:19,740 --> 00:06:24,580
+menu item they all have
+their own name and price but
+
+92
+00:06:24,580 --> 00:06:28,600
+then when you go into drink
+you add drink size so you
+
+93
+00:06:28,600 --> 00:06:31,380
+just overwrite the original
+to string method and just
+
+94
+00:06:31,380 --> 00:06:35,120
+add the drink size to it
+and so on to each subclass
+
+95
+00:06:38,690 --> 00:06:42,110
+and here is an example
+of me using generics
+
+96
+00:06:43,280 --> 00:06:48,640
+I made an array list
+which holds all different
+
+97
+00:06:48,640 --> 00:06:53,220
+types of my menu items
+which are all different
+
+98
+00:06:53,220 --> 00:06:57,740
+objects basically some
+of them are drinks like
+
+99
+00:06:57,740 --> 00:07:02,640
+lattes, espressos and
+also there's pastries And
+
+100
+00:07:07,490 --> 00:07:11,650
+I've used this both in my menu
+
+101
+00:07:11,650 --> 00:07:13,670
+class and in my shop class.
+
+102
+00:07:18,230 --> 00:07:22,000
+Here is my UML diagram
+of my whole program.
+
+103
+00:07:23,170 --> 00:07:24,850
+It's sideways
+because it couldn't
+
+104
+00:07:24,850 --> 00:07:27,550
+fit it all in vertical setup.
+
+105
+00:07:28,570 --> 00:07:29,690
+Okay,
+
+106
+00:07:42,750 --> 00:07:44,410
+here's my code again,
+
+107
+00:07:44,750 --> 00:07:46,450
+going back to my code now.
+
+108
+00:07:47,310 --> 00:07:49,850
+So, here's a cool thing
+I learned how to do,
+
+109
+00:07:50,570 --> 00:07:50,970
+um,
+
+110
+00:07:51,250 --> 00:07:54,870
+so to have it, have it
+always ask me what I want
+
+111
+00:07:54,870 --> 00:07:57,570
+to do after finishing
+something, like adding something
+
+112
+00:07:57,570 --> 00:08:00,350
+to the menu, or have it
+like ask me again what
+
+113
+00:08:00,350 --> 00:08:04,230
+I want to do, I just made
+a boolean variable here,
+
+114
+00:08:04,410 --> 00:08:09,490
+which stores true whatever
+is running, and basically,
+
+115
+00:08:09,920 --> 00:08:13,130
+I'll do a loop while running,
+
+116
+00:08:13,410 --> 00:08:16,570
+it shows, like it
+prints out this menu
+
+117
+00:08:16,570 --> 00:08:20,990
+every single time
+like and then here
+
+118
+00:08:20,990 --> 00:08:26,710
+I did a switch case
+scenario switch so
+
+119
+00:08:28,390 --> 00:08:30,970
+when I say case one I'm
+saying I want to view
+
+120
+00:08:30,970 --> 00:08:33,210
+menu so then it's
+going to print out menu
+
+121
+00:08:33,930 --> 00:08:38,070
+and so on for each one
+of them and it breaks
+
+122
+00:08:38,070 --> 00:08:41,240
+whatever like you do
+then but then exit
+
+123
+00:08:41,240 --> 00:08:44,140
+which is the last choice,
+which is choice 4.
+
+124
+00:08:45,590 --> 00:08:49,070
+If I choose 4, I
+have to do, I have to
+
+125
+00:08:49,070 --> 00:08:51,830
+turn running into
+false. That way it exits
+
+126
+00:08:51,830 --> 00:08:53,790
+the loops and it
+doesn't ask me again.
+
+127
+00:08:54,930 --> 00:08:57,330
+It doesn't ask me again
+if I want to view,
+
+128
+00:08:57,350 --> 00:08:59,490
+if I want to make
+another, if I have
+
+129
+00:08:59,490 --> 00:09:01,330
+another choice I want
+to make over here.
+
+130
+00:09:02,070 --> 00:09:04,130
+Same thing with printing.
+
+131
+00:09:05,070 --> 00:09:08,710
+Same thing with checkout,
+sorry, I mean choice
+
+132
+00:09:08,710 --> 00:09:14,570
+four it'll print out
+my receipt and then do
+
+133
+00:09:14,570 --> 00:09:18,110
+running as false so it
+also breaks out of the
+
+134
+00:09:22,160 --> 00:09:25,810
+nice and then here in
+my shot class I made the
+
+135
+00:09:25,810 --> 00:09:28,790
+tax rate as a private
+static final double this
+
+136
+00:09:28,790 --> 00:09:31,510
+way I cannot change it
+since it doesn't change
+
+137
+00:09:32,400 --> 00:09:37,990
+and I made an itemless
+holding I menu items are
+
+138
+00:09:37,990 --> 00:09:40,990
+using the generic ArrayList
+that I've created.
+
+139
+00:09:43,250 --> 00:09:46,310
+So what this class
+basically does is it runs
+
+140
+00:09:46,310 --> 00:09:48,510
+everything together,
+puts everything together.
+
+141
+00:09:50,030 --> 00:09:52,670
+After creating
+like my customer,
+
+142
+00:09:53,170 --> 00:09:56,770
+it also prints out, helps me
+
+143
+00:09:56,770 --> 00:09:58,410
+print out the
+menu and all that.
